@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# One line promoting Indonesia to the world:
+"""Write the entry: a single vivid line that makes someone who has never been to Indonesia want to book a flight."""
 import os
 
-SENTENCE = "Indonesia: where sunrise hikes end in volcano craters, lunch is rendang that ruins all other food forever, and strangers become family before the coffee cools — book the ticket, thank me later."
+SENTENCE = "Indonesia: where sunrise hikes end in volcano craters, lunch is rendang that ruins every other meal forever, and strangers feel like family before the coffee cools — book the ticket now."
 
 
 def main():
